@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>StudyHub – Learning Resources</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="font-sans bg-slate-50 leading-normal text-gray-900 p-4 sm:p-6 flex justify-center items-start">
+    <div class="max-w-[1100px] w-full" role="main">
+
+        <!-- Header -->
+        <header class="gap-4 flex justify-between mb-6 flex-col sm:flex-row items-start sm:items-center" aria-label="Main navigation">
+            <div class="gap-3 flex items-center">
+                <div class="rounded-lg bg-gradient-to-tr from-indigo-600 to-cyan-500 shadow-lg w-12 h-12 flex items-center justify-center text-white font-bold">
+                    SH
+                </div>
+                <div>
+                    <div class="font-extrabold">StudyHub</div>
+                    <div class="text-slate-600 text-xs">Learn together • Build faster</div>
+                </div>
+            </div>
+
+            <nav class="gap-1 sm:gap-2 md:gap-3 lg:gap-4 flex items-center text-xs sm:text-sm lg:text-base flex-wrap" aria-label="Primary">
+                <a href="#courses" class="text-slate-600 py-2 px-3 no-underline font-semibold rounded-lg hover:bg-slate-100 transition-colors">Courses</a>
+                <a href="#resources" class="text-slate-600 py-2 px-3 no-underline font-semibold rounded-lg hover:bg-slate-100 transition-colors">Resources</a>
+                <a href="#community" class="text-slate-600 py-2 px-3 no-underline font-semibold rounded-lg hover:bg-slate-100 transition-colors">Community</a>
+                <a href="#signup" class="bg-blue-600 text-white py-2 px-3 no-underline font-semibold rounded-lg hover:bg-blue-700 transition-colors">Get Started</a>
+            </nav>
+        </header>
+
+        <!-- Hero -->
+        <section class="grid grid-cols-1 lg:grid-cols-14 gap-6 items-start mb-6" aria-labelledby="hero-heading">
+            <div class="lg:col-span-9 bg-gradient-to-b from-white/60 to-white/90 rounded-xl shadow-lg p-6">
+                <h1 class="font-bold text-2xl sm:text-3xl lg:text-4xl mb-2 lg:mb-3">
+                    Your weekly learning playground
+                </h1>
+
+                <p class="text-slate-600 mb-4 text-sm sm:text-base">
+                    Curated bite-sized courses, hands-on projects, and community challenges to keep you learning consistently.
+                </p>
+
+                <div class="flex gap-3 flex-wrap">
+                    <button class="border-0 py-3 px-4 rounded-lg cursor-pointer font-bold bg-blue-600 text-white text-sm hover:bg-blue-700 transition-colors">
+                        Explore Courses
+                    </button>
+                    <button class="border-0 py-3 px-4 rounded-lg cursor-pointer font-bold border-2 border-slate-300 text-blue-600 bg-transparent text-sm hover:bg-slate-50 transition-colors">
+                        Join Community
+                    </button>
+                </div>
+
+                <hr class="my-4 border-t border-gray-200">
+
+                <div class="flex gap-4 flex-wrap">
+                    <div class="min-w-[140px]">
+                        <div class="text-slate-600 text-xs">Next live workshop</div>
+                        <div class="font-bold text-sm sm:text-base">Stateful APIs • Dec 15</div>
+                    </div>
+                    <div class="min-w-[140px]">
+                        <div class="text-slate-600 text-xs">Active learners</div>
+                        <div class="font-bold text-sm sm:text-base">3,412</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Signup card -->
+            <aside class="lg:col-span-5 bg-gradient-to-b from-white/60 to-white/90 rounded-xl shadow-lg p-6" aria-labelledby="signup-title">
+                <h2 class="text-lg font-bold mb-2" id="signup-title">Start your free plan</h2>
+
+                <p class="text-slate-600 text-sm sm:text-base mb-3">
+                    No credit card – upgrade anytime.
+                </p>
+
+                <form id="signup" class="flex flex-col gap-3">
+                    <input type="text" placeholder="Full name" class="text-sm p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" />
+                    <input type="email" placeholder="Email address" class="text-sm p-3 rounded-lg border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent" />
+                    <button type="submit" class="border-0 py-3 px-4 rounded-lg cursor-pointer font-bold bg-blue-600 text-white text-sm hover:bg-blue-700 transition-colors">
+                        Create account
+                    </button>
+                </form>
+            </aside>
+        </section>
+
+        <!-- Features -->
+        <section class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-6" aria-label="features">
+            <div class="bg-white rounded-xl shadow-lg gap-3 p-4 flex items-start">
+                <div class="w-12 h-12 flex-shrink-0 rounded-xl bg-indigo-50 flex items-center justify-center font-bold text-indigo-600">
+                    PG
+                </div>
+                <div>
+                    <h3 class="mb-1 text-base font-bold">Project Guided</h3>
+                    <p class="text-slate-600 text-sm">Short projects with guided steps and solution walkthroughs.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg gap-3 p-4 flex items-start">
+                <div class="w-12 h-12 flex-shrink-0 rounded-xl bg-orange-50 flex items-center justify-center font-bold text-orange-600">
+                    LR
+                </div>
+                <div>
+                    <h3 class="mb-1 text-base font-bold">Learning Roadmaps</h3>
+                    <p class="text-slate-600 text-sm">Structured paths from beginner to job-ready levels.</p>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-xl shadow-lg gap-3 p-4 flex items-start">
+                <div class="w-12 h-12 flex-shrink-0 rounded-xl bg-lime-100 flex items-center justify-center font-bold text-lime-700">
+                    CM
+                </div>
+                <div>
+                    <h3 class="mb-1 text-base font-bold">Community Mentors</h3>
+                    <p class="text-slate-600 text-sm">Mentor hours and peer feedback to accelerate growth.</p>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
